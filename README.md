@@ -10,3 +10,4 @@ Ai Usage
 
 I used AI as a learning and development assistant during this project. It helped me think through some ideas, understand certain concepts, debug issues, and improve parts of the project. I also used it for guidance while working on the design and functionality.
 
+Gemini is use to make the symbols of logic gates, the current flowing light, for working mechanism of logic gate and all other are tested and changes were made by me.
